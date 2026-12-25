@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LC Uploader</title>
+<meta name="description" content="A private Windows app that uploads approved videos to one YouTube channel and reads its statistics.">
+<link rel="canonical" href="https://sskullestad-web.github.io/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<strong>LC Uploader</strong>
+<a href="./">Home</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms</a>
+</header>
+<main>
+<h1>LC Uploader</h1>
+<p>LC Uploader is a private Windows app for the YouTube channel League Central Clips. It uploads videos that the channel owner has approved, and shows the owner how the channel's videos perform.</p>
+<p class="muted">The app runs on the channel owner's own computer. It is not offered for download, and nobody else can sign in to it through this website.</p>
+<h2>What the app does</h2>
+<ul>
+<li>Uploads finished videos to the channel, with title, description, tags and thumbnail, after the owner has approved each video.</li>
+<li>Schedules when an uploaded video becomes public.</li>
+<li>Reads the channel's own video list and statistics, so the owner can plan future videos.</li>
+</ul>
+<h2>Why it asks for access to a Google account</h2>
+<p>The app uses YouTube API Services. The channel owner signs in on Google's own page and gives the app three permissions:</p>
+<ul>
+<li><strong>Upload videos</strong> (<code>youtube.upload</code>), to upload approved videos and their thumbnails.</li>
+<li><strong>View the YouTube account</strong> (<code>youtube.readonly</code>), to check that the right channel is signed in, and to read its videos and public counts.</li>
+<li><strong>View YouTube Analytics reports</strong> (<code>yt-analytics.readonly</code>), to read views, watch time and subscribers gained for the channel's own videos.</li>
+</ul>
+<p>The app never sees the owner's Google password. The <a href="privacy.html">privacy policy</a> explains what is stored and how to remove it.</p>
+<h2>Contact</h2>
+<p>Questions can be sent through <a href="https://github.com/sskullestad-web/sskullestad-web.github.io/issues">GitHub Issues</a>. Issues are public, so please leave out personal information.</p>
+</main>
+<footer>LC Uploader is an independent, private tool. It is not made, endorsed or certified by YouTube, Google or Riot Games.</footer>
+</body>
+</html>
